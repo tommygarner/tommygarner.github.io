@@ -14,7 +14,7 @@ tags:
 [<i class="fab fa-github" aria-hidden="true"></i> View Code on GitHub](https://github.com/tommygarner/spotify-wrapped-9years){: .btn .btn--primary}
 [<i class="fas fa-play" aria-hidden="true"></i> Live Site](https://spotify-wrapped-9years.onrender.com/){: .btn}
 
-Spotify Wrapped covers one year. I requested my full extended streaming history and built the version I actually wanted: ten years, 124,748 streams, and about 4,900 hours, told as a story instead of a dashboard.
+Spotify Wrapped covers one year. I requested my full extended streaming history and built the version I actually wanted: ten years, 124,748 streams, and about 4,900 hours, told as a story instead of a dashboard. Fair warning: it's a little exposing (yes, it knows I played 64 Christmas songs on November 8), but I hope you enjoy the storytelling.
 
 ![Every day of the decade](/images/decade-wrapped-calendar.jpg)
 *Every day since September 2016. The tour steps through moments like my biggest day, longest streak, and the week Juice WRLD died.*
