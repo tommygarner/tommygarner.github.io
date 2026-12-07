@@ -160,24 +160,27 @@ Pricing Analyst at Ticketmaster and UT MS in Business Analytics graduate, with a
 *Austin, TX \| September 2026 - Present*
 
 <img src="/images/logos/LN_Logo_Primary_Red-Black-web.png" alt="Live Nation" class="employer-logo"> **Live Nation \| Venue Nation Rotational Intern**
-*Austin, TX \| May 2026 - August 2026*
+*Dallas, TX \| May 2026 - August 2026*
+*   Moved 106 marketing holds into local partner accounts in Archtics to set up pre-sale inventory.
+*   Documented event build processes across 4 Ticketmaster systems: Archtics, TM1, Host, and Event Management Tool.
+*   Produced a recap Instagram carousel for Toyota Music Factory Pavilion that reached 18.5K views, 2x a typical post.
 
 <img src="/images/logos/cisco.png" alt="Cisco" class="employer-logo"> **Cisco \| Business Analyst Intern (MSBA Capstone)**
 *Austin, TX \| January 2026 - May 2026*
-*   Architected a real-time observability pipeline using OpenTelemetry for Cisco's internal Google ADK agent to streamline firewall connectivity troubleshooting.
-*   Defined and instrumented KPIs in Python to quantify user interaction patterns and agent reliability across the enterprise.
-*   Developed Grafana dashboards connected to Prometheus metrics to provide stakeholders with actionable visibility into agent usage and performance.
-*   Managed deployments within a cloud-native ecosystem using GitHub and Kubernetes.
+*   Instrumented an internal production AI agent (Google ADK) with OpenTelemetry to log custom usage metrics.
+*   Defined 5+ Prometheus metrics, including tool error rates and LLM token usage, tracked in Grafana dashboards.
 
 <img src="/images/logos/iheartmedia.png" alt="iHeartMedia" class="employer-logo"> **iHeartMedia \| Promotions and Content Creation**
 *Austin, TX \| September 2023 - July 2025*
-*   Architected Power BI dashboards integrating cross-platform promotional, content, and audience engagement data to support B2B sales and local client strategy.
-*   Executed event activations and content creation for Austin's top media markets.
+*   Built 2 Power BI dashboards on Instagram engagement across 10 accounts to inform promotional and on-air strategy.
+*   Reported on three $10K+ campaigns for the B2B sales team to support client retention.
+*   Analyzed engagement across 50+ live contests and events to guide event format and scheduling.
 
 <img src="/images/logos/sil-global.png" alt="SIL Global" class="employer-logo"> **SIL Global \| Data and Business Analyst (Volunteer)**
 *Remote \| April 2025 - Present*
-*   Developed Amazon QuickSight dashboards to visualize key organizational impact metrics for stakeholders.
-*   Reviewed API integrations and collaborated with the data team to define and track new data.
+*   Maintain 2 AWS QuickSight dashboards that track data quality and progress on global language projects.
+*   Standardized 2K partner organization names with Python fuzzy matching and regex to build an entity hierarchy.
+*   Validated metadata during a Preservica API integration to improve international reporting accuracy.
 
 ## Education
 
