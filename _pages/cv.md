@@ -93,7 +93,7 @@ Pricing Analyst at Ticketmaster
 [Download Resume]({{ base_path }}/files/ThomasGarner_Resume.pdf){: .btn .btn--info}
 
 <p style="font-size: 1.1em; line-height: 1.7; margin: 0.8em 0 0.4em;">
-UT MS in Business Analytics graduate, with a focus on live entertainment. With projects on ticketing, forecasting, agents, and dashboarding, I'm currently looking for opportunities to apply my skills to the industry and enhance the experience for fans, artists, and teams.
+Pricing Analyst at Ticketmaster and UT MS in Business Analytics graduate, with a focus on live entertainment. With projects on ticketing, forecasting, agents, and dashboarding, I use data to improve the experience for fans, artists, and teams.
 </p>
 
 <div class="featured-card">
@@ -157,7 +157,7 @@ UT MS in Business Analytics graduate, with a focus on live entertainment. With p
 ## Professional Experience
 
 <img src="/images/logos/ticketmaster.png?v=2" alt="Ticketmaster" class="employer-logo" style="height:20px;"> **Ticketmaster \| Pricing Analyst**
-*September 2026 - Present*
+*Austin, TX \| September 2026 - Present*
 
 <img src="/images/logos/LN_Logo_Primary_Red-Black-web.png" alt="Live Nation" class="employer-logo"> **Live Nation \| Venue Nation Rotational Intern**
 *Austin, TX \| May 2026 - August 2026*
