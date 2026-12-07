@@ -98,20 +98,20 @@ UT MS in Business Analytics graduate, with a focus on live entertainment. With p
 
 <div class="featured-card">
   <div class="featured-card-label">Featured Project</div>
-  <h3><a href="/portfolio/demand-forecasting-seatdata.io-final-results/">Demand Forecasting for Secondary Ticket Sales</a></h3>
-  <p>Uses 4 months of StubHub data across 138K events to forecast 7-day secondary sales velocity, giving primary pricing teams actionable demand signals 6+ weeks before showtime.</p>
+  <h3><a href="/portfolio/decade-wrapped/">A Decade Wrapped</a></h3>
+  <p>A scrolling data story built from ten years of my Spotify streaming history: every day, every concert, and how my taste changed. Built with Python, D3, and Flask.</p>
   <div class="fp-stats">
     <div>
-      <span class="fp-stat-num">91%+</span>
-      <span class="fp-stat-label">Recall on active events, 6 weeks out</span>
+      <span class="fp-stat-num">124,748</span>
+      <span class="fp-stat-label">Streams over ten years</span>
     </div>
     <div>
-      <span class="fp-stat-num">6–8 tickets</span>
-      <span class="fp-stat-label">RMSE for most event categories</span>
+      <span class="fp-stat-num">58</span>
+      <span class="fp-stat-label">Concerts mapped to listening</span>
     </div>
   </div>
-  <a href="/portfolio/demand-forecasting-seatdata.io-final-results/" class="btn btn--info" style="margin-right:0.5em;">View Project</a>
-  <a href="https://event-explorer.streamlit.app/" class="btn btn--light">Open Dashboard</a>
+  <a href="/portfolio/decade-wrapped/" class="btn btn--info" style="margin-right:0.5em;">View Project</a>
+  <a href="https://spotify-wrapped-9years.onrender.com/" class="btn btn--light">Open Site</a>
 </div>
 
 ## Technical Skills
