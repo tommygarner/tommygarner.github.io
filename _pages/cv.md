@@ -88,7 +88,7 @@ redirect_from:
 
 ## Data Scientist · Live Entertainment
 **MS Business Analytics · The University of Texas at Austin · May 2026**
-Venue Nation Rotational Intern at Live Nation Entertainment
+Pricing Analyst at Ticketmaster
 
 [Download Resume]({{ base_path }}/files/ThomasGarner_Resume.pdf){: .btn .btn--info}
 
@@ -156,8 +156,11 @@ UT MS in Business Analytics graduate, with a focus on live entertainment. With p
 
 ## Professional Experience
 
+<img src="/images/logos/ticketmaster.png" alt="Ticketmaster" class="employer-logo" style="height:20px;"> **Ticketmaster \| Pricing Analyst**
+*September 2026 - Present*
+
 <img src="/images/logos/LN_Logo_Primary_Red-Black-web.png" alt="Live Nation" class="employer-logo"> **Live Nation \| Venue Nation Rotational Intern**
-*Austin, TX \| May 2026 - Present*
+*Austin, TX \| May 2026 - August 2026*
 
 <img src="/images/logos/cisco.png" alt="Cisco" class="employer-logo"> **Cisco \| Business Analyst Intern (MSBA Capstone)**
 *Austin, TX \| January 2026 - May 2026*
