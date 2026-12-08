@@ -104,6 +104,7 @@ exclude:
   - .asset-cache
   - .bundle
   - .github
+  - scripts
   - .jekyll-assets-cache
   - .sass-cache
   - assets/js/_main.js
